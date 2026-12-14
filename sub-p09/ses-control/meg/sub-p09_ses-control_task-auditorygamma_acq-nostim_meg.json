@@ -1,0 +1,18 @@
+{
+  "TaskName": "auditory gamma-frequency stimulation",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "DewarPosition": "n/a",
+  "DigitizedLandmarks": false,
+  "DigitizedHeadPoints": false,
+  "MEGChannelCount": 16,
+  "MiscChannelCount": 2,
+  "RecordingDuration": 336.0030023527288,
+  "Manufacturer": "FieldLine Inc.",
+  "ManufacturersModelName": "n/a",
+  "InstitutionName": "Charité – Universitätsmedizin Berlin",
+  "InstitutionAddress": "n/a",
+  "Instructions": "n/a",
+  "RecordingType": "continuous"
+}

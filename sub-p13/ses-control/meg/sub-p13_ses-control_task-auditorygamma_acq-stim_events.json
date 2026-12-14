@@ -1,0 +1,16 @@
+{
+  "onset": {
+    "Description": "Event onset relative to the first retained MEG sample",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration; the upstream marker stream supplies no durations",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Raw marker code; meanings were not documented upstream"
+  },
+  "value": {
+    "Description": "Raw ExperimentMarkers stream value preserved without interpretation"
+  }
+}

@@ -1,0 +1,16 @@
+# Single-trial assessment of gamma-frequency brain oscillations targeted by transcranial alternating current stimulation (tACS) dataset
+
+This raw human OPM-MEG BIDS conversion contains 76 recordings from the 19 participants who completed the upstream study. It converts every upstream XDF recording from the `control` and `exp` sessions and the `no_stim` and `stim` conditions.
+
+Source: immutable GIN dataset DOI [10.12751/g-node.d672r2](https://doi.gin.g-node.org/10.12751/g-node.d672r2/), published 2025-07-31 under CC BY 4.0. The BIDS `Name` and `Authors` reproduce that registry record.
+
+## Labels and scope
+
+- `ses-control` and `ses-exp` reproduce the upstream `control` and `exp` directory names.
+- `task-auditorygamma` summarizes the documented auditory gamma-frequency stimulation task.
+- `acq-nostim` and `acq-stim` reproduce the upstream `no_stim.xdf` and `stim.xdf` filenames.
+- Sixteen OPM channels explicitly listed by the upstream README are retained as MEG, with the documented sound and tACS ADC channels retained as miscellaneous channels. The additional XDF channel `00:04:50` is omitted because the upstream README does not include it in the declared 16-channel OPM list and does not document its role.
+
+The XDF container, behavioral `.npy` files, repository metadata, and participant-response values are not distributed in this BIDS tree. Raw ExperimentMarkers codes are preserved in `events.tsv`; their meanings were not documented upstream and are not inferred. The source XDF acquisition datetimes and hostnames are not carried into the FIF files.
+
+The upstream record and README contain no ethics-approval statement, so `EthicsApprovals` is absent.

@@ -1,0 +1,5 @@
+{
+  "MEGCoordinateSystem": "Other",
+  "MEGCoordinateUnits": "mm",
+  "MEGCoordinateSystemDescription": "The XDF channel metadata contains numeric field_X, field_Y, and field_Z values but does not name an anatomical coordinate frame; coordinates were not imported to avoid inventing that frame."
+}

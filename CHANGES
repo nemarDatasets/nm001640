@@ -1,0 +1,2 @@
+1.0.0 2026-12-14
+- Converted the immutable GIN DOI snapshot XDF streams to BIDS MEG FIF.

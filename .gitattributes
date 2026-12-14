@@ -1,0 +1,6 @@
+*.fif annex.largefiles=(largerthan=10mb)
+*.json annex.largefiles=nothing
+*.tsv annex.largefiles=nothing
+README annex.largefiles=nothing
+CHANGES annex.largefiles=nothing
+LICENSE annex.largefiles=nothing
