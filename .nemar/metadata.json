@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Single-trial assessment of gamma-frequency brain oscillations targeted by transcranial alternating current stimulation (tACS) dataset",
+  "description": "Raw optically pumped magnetometer MEG (OPM-MEG) recordings from 19 participants undergoing an auditory gamma-frequency stimulation task, with and without transcranial alternating current stimulation (tACS). The dataset supports single-trial assessment of gamma-frequency brain oscillations targeted by tACS. This BIDS conversion contains 76 recordings across control and experimental sessions and no-stimulation and stimulation conditions.",
+  "methods_description": "Sixteen OPM channels were recorded as MEG, together with sound and tACS ADC channels retained as miscellaneous channels. Recordings were originally acquired as XDF files and converted to FIF in BIDS format. Sessions were control and exp, with no_stim and stim conditions in an auditory gamma task.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Vincent Jonany": {
       "orcid": "0009-0001-6143-2574",
@@ -53,6 +58,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "OPM-MEG"
+    },
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "transcranial alternating current stimulation"
+    },
+    {
+      "term": "gamma oscillations"
+    },
+    {
+      "term": "auditory stimulation"
+    },
+    {
+      "term": "single-trial analysis"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.12751/g-node.d672r2",
@@ -70,14 +97,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Single-trial assessment of gamma-frequency brain oscillations targeted by transcranial alternating current stimulation (tACS) dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "MEG Dataset",
   "modalities": [
     "meg"
   ],
-  "resource_type_specific": "MEG Dataset",
   "sizes": [
     "1.77 GB (77 files)"
   ],
@@ -86,29 +110,5 @@
     ".json",
     ".tsv"
   ],
-  "description": "Raw human optically pumped magnetometer MEG (OPM-MEG) recordings used for single-trial assessment of gamma-frequency brain oscillations targeted by transcranial alternating current stimulation (tACS). The BIDS conversion contains 76 recordings from 19 participants across control and experimental sessions, with stimulation and no-stimulation conditions during an auditory gamma-frequency task. Data were converted from the upstream XDF recordings published on GIN.",
-  "methods_description": "Sixteen OPM channels were recorded as MEG, together with sound and tACS ADC channels retained as miscellaneous channels. Recordings were made in control and exp sessions under no_stim and stim conditions during an auditory gamma-frequency stimulation task, and ExperimentMarkers event codes are preserved in events.tsv.",
-  "keywords": [
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    },
-    {
-      "term": "Transcranial Direct Current Stimulation"
-    },
-    {
-      "term": "OPM-MEG"
-    },
-    {
-      "term": "tACS"
-    },
-    {
-      "term": "gamma oscillations"
-    },
-    {
-      "term": "auditory stimulation"
-    }
-  ],
-  "source_hash": "964ed6b6658a89c5209602627c4de2aea140190db4e3b310864431d93ffa1485"
+  "source_hash": "4a12110984504b24d13398d5b5c09512ddfffd226d227d692ce540c1a7de2fc3"
 }
