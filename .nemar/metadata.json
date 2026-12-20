@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Single-trial assessment of gamma-frequency brain oscillations targeted by transcranial alternating current stimulation (tACS) dataset",
-  "description": "Raw optically pumped magnetometer MEG (OPM-MEG) recordings from 19 healthy adults undergoing auditory gamma-frequency stimulation, with and without transcranial alternating current stimulation (tACS). The dataset supports single-trial assessment of gamma-frequency brain oscillations targeted by tACS. Each participant completed control and experimental sessions, each with no-stimulation and stimulation recordings.",
-  "methods_description": "OPM-MEG was recorded from 16 channels at 1000 Hz, together with sound and tACS ADC channels stored as miscellaneous channels. Each participant completed two sessions (control and exp), each with a no-stimulation and a stimulation recording during an auditory gamma-frequency task. Source XDF files were converted to FIF in BIDS format.",
+  "description": "Raw optically pumped magnetometer MEG (OPM-MEG) recordings from 19 adults during auditory gamma-frequency stimulation, with and without transcranial alternating current stimulation (tACS). Each participant was recorded in a control and an experimental session, each with no-stimulation and stimulation recordings. The dataset supports single-trial assessment of gamma-frequency brain oscillations targeted by tACS. It is a BIDS conversion of an upstream GIN deposit.",
+  "methods_description": "OPM-MEG was recorded with 16 OPM channels at 1000 Hz, plus auxiliary sound and tACS ADC channels, in two sessions per participant (control and exp), each with no-stimulation and stimulation recordings. Event markers from the acquisition were preserved in events files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -68,9 +68,7 @@
       "term": "OPM-MEG"
     },
     {
-      "term": "Transcranial Direct Current Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
+      "term": "Transcranial Direct Current Stimulation"
     },
     {
       "term": "tACS"
@@ -112,5 +110,5 @@
     ".json",
     ".tsv"
   ],
-  "source_hash": "2f9526dd294bfcce2401e8e63fec25194dd0871d81f391482d950b61bf1b1124"
+  "source_hash": "c1b00053be20564cab58b001a83a9bb7cd8a8d74817eb3d862bc487bd70361c5"
 }
