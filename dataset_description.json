@@ -5,6 +5,9 @@
   "Version": "1.0.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
+  "EthicsApprovals": [
+    "Approved by the ethics committee of the Charité – Universitätsmedizin Berlin (EA1/077/18)."
+  ],
   "Authors": [
     "Vincent Jonany",
     "David Haslacher",
@@ -17,7 +20,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "NEMAR Hydrogen XDF-to-FIF conversion",
+      "Name": "NEMAR XDF-to-FIF conversion",
       "Version": "1.0"
     }
   ],
