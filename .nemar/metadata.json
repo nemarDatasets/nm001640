@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Single-trial assessment of gamma-frequency brain oscillations targeted by transcranial alternating current stimulation (tACS) dataset",
-  "description": "Raw optically pumped magnetometer MEG (OPM-MEG) recordings from 19 participants undergoing an auditory gamma-frequency stimulation task, with and without transcranial alternating current stimulation (tACS). The dataset supports single-trial assessment of gamma-frequency brain oscillations targeted by tACS. This BIDS conversion contains 76 recordings across control and experimental sessions and no-stimulation and stimulation conditions.",
-  "methods_description": "Sixteen OPM channels were recorded as MEG, together with sound and tACS ADC channels retained as miscellaneous channels. Recordings were originally acquired as XDF files and converted to FIF in BIDS format. Sessions were control and exp, with no_stim and stim conditions in an auditory gamma task.",
+  "description": "Raw optically pumped magnetometer MEG (OPM-MEG) recordings from 19 healthy adults undergoing auditory gamma-frequency stimulation, with and without transcranial alternating current stimulation (tACS). The dataset supports single-trial assessment of gamma-frequency brain oscillations targeted by tACS. Each participant completed control and experimental sessions, each with no-stimulation and stimulation recordings.",
+  "methods_description": "OPM-MEG was recorded from 16 channels at 1000 Hz, together with sound and tACS ADC channels stored as miscellaneous channels. Each participant completed two sessions (control and exp), each with a no-stimulation and a stimulation recording during an auditory gamma-frequency task. Source XDF files were converted to FIF in BIDS format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -60,24 +60,26 @@
   },
   "keywords": [
     {
-      "term": "OPM-MEG"
-    },
-    {
       "term": "Magnetoencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
     },
     {
-      "term": "transcranial alternating current stimulation"
+      "term": "OPM-MEG"
+    },
+    {
+      "term": "Transcranial Direct Current Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
+    },
+    {
+      "term": "tACS"
     },
     {
       "term": "gamma oscillations"
     },
     {
       "term": "auditory stimulation"
-    },
-    {
-      "term": "single-trial analysis"
     }
   ],
   "related_identifiers": [
@@ -110,5 +112,5 @@
     ".json",
     ".tsv"
   ],
-  "source_hash": "4a12110984504b24d13398d5b5c09512ddfffd226d227d692ce540c1a7de2fc3"
+  "source_hash": "2f9526dd294bfcce2401e8e63fec25194dd0871d81f391482d950b61bf1b1124"
 }
