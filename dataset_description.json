@@ -2,7 +2,7 @@
   "Name": "Single-trial assessment of gamma-frequency brain oscillations targeted by transcranial alternating current stimulation (tACS) dataset",
   "BIDSVersion": "1.10.1",
   "DatasetVersion": "1.0.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "EthicsApprovals": [
