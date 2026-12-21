@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Single-trial assessment of gamma-frequency brain oscillations targeted by transcranial alternating current stimulation (tACS) dataset",
-  "description": "Raw optically pumped magnetometer MEG (OPM-MEG) recordings from 19 adults during auditory gamma-frequency stimulation, with and without transcranial alternating current stimulation (tACS). Each participant completed control and experimental sessions, each with no-stimulation and stimulation recordings. The data support single-trial assessment of gamma-frequency brain oscillations targeted by tACS.",
-  "methods_description": "OPM-MEG was recorded at 1000 Hz with 16 OPM channels plus sound and tACS ADC channels stored as miscellaneous channels. Each subject had two sessions (control and exp), and each session had a no-stimulation and a stimulation recording. The original XDF files were converted to FIF in BIDS format.",
+  "description": "This dataset contains raw optically pumped magnetometer magnetoencephalography (OPM-MEG) recordings from 19 adults during an auditory gamma-frequency stimulation task, with and without transcranial alternating current stimulation (tACS). Each participant completed control and experimental sessions, each with no-stimulation and stimulation recordings. The data support single-trial assessment of gamma-frequency brain oscillations targeted by tACS.",
+  "methods_description": "OPM-MEG was recorded at 1000 Hz with 16 OPM channels plus 2 miscellaneous channels (sound and tACS ADC). Each participant had two sessions (control and exp), each with a no-stimulation and a stimulation recording. The data were converted from XDF to BIDS/FIF format, and the raw event marker codes were preserved.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -73,7 +73,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
     },
     {
-      "term": "tACS"
+      "term": "transcranial alternating current stimulation"
     },
     {
       "term": "gamma oscillations"
@@ -112,5 +112,5 @@
     ".json",
     ".tsv"
   ],
-  "source_hash": "f6a14bb7eb18b2e00d81a5a2d28632d1415b6db9744fcad9a5fe2a192a501ed0"
+  "source_hash": "d7b738a6d94b27c9518dec072190b94d210e392fbd56af230c5ba8a91d765865"
 }
