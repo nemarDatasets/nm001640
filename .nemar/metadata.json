@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Single-trial assessment of gamma-frequency brain oscillations targeted by transcranial alternating current stimulation (tACS) dataset",
-  "description": "Raw optically pumped magnetometer MEG (OPM-MEG) recordings from 19 adults during auditory gamma-frequency stimulation, with and without transcranial alternating current stimulation (tACS). Each participant was recorded in a control and an experimental session, each with no-stimulation and stimulation recordings. The dataset supports single-trial assessment of gamma-frequency brain oscillations targeted by tACS. It is a BIDS conversion of an upstream GIN deposit.",
-  "methods_description": "OPM-MEG was recorded with 16 OPM channels at 1000 Hz, plus auxiliary sound and tACS ADC channels, in two sessions per participant (control and exp), each with no-stimulation and stimulation recordings. Event markers from the acquisition were preserved in events files.",
+  "description": "Raw optically pumped magnetometer MEG (OPM-MEG) recordings from 19 adults during auditory gamma-frequency stimulation, with and without transcranial alternating current stimulation (tACS). Each participant completed control and experimental sessions, each with no-stimulation and stimulation recordings. The data support single-trial assessment of gamma-frequency brain oscillations targeted by tACS.",
+  "methods_description": "OPM-MEG was recorded at 1000 Hz with 16 OPM channels plus sound and tACS ADC channels stored as miscellaneous channels. Each subject had two sessions (control and exp), and each session had a no-stimulation and a stimulation recording. The original XDF files were converted to FIF in BIDS format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -68,7 +68,9 @@
       "term": "OPM-MEG"
     },
     {
-      "term": "Transcranial Direct Current Stimulation"
+      "term": "Transcranial Direct Current Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
     },
     {
       "term": "tACS"
@@ -110,5 +112,5 @@
     ".json",
     ".tsv"
   ],
-  "source_hash": "c1b00053be20564cab58b001a83a9bb7cd8a8d74817eb3d862bc487bd70361c5"
+  "source_hash": "f6a14bb7eb18b2e00d81a5a2d28632d1415b6db9744fcad9a5fe2a192a501ed0"
 }
